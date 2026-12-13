@@ -3,7 +3,7 @@
 
 package:
   name: r-gensa
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 68970dc3b463986b5b7130acbd42a5ae5a85835d004fb54f81b3ef5c2fccf925
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
